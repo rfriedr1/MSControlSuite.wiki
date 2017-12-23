@@ -11,6 +11,10 @@ MSControl's task is to control the hardware, retrieve data and save data.
 
 Sample preparation and analysis can be fully automated, since MSControl uses so called run-scripts to run sequences of pre-defined actions (e.g. opening and closing valves, set temperatures, retrieve data from a mass-spectrometer etc etc.)
 
+List of run-script [commands](https://github.com/rfriedr1/MSControlSuite/wiki/Run-script-commands).
+
+Let of supported [hardware](https://github.com/rfriedr1/MSControlSuite/wiki/Run-script-commands).
+
 ## MSEval
 
 MSEval is a data-viewer and data-reduction tool for data collected with MSControl.
