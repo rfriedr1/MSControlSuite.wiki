@@ -13,7 +13,7 @@ Sample preparation and analysis can be fully automated, since MSControl uses so 
 
 List of run-script [commands](https://github.com/rfriedr1/MSControlSuite/wiki/Run-script-commands).
 
-Let of supported [hardware](https://github.com/rfriedr1/MSControlSuite/wiki/Run-script-commands).
+Let of supported [hardware](https://github.com/rfriedr1/MSControlSuite/wiki/Supported-hardware).
 
 ## MSEval
 
