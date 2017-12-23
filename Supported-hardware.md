@@ -1,4 +1,3 @@
-# Supported hardware
 * Agilent 34980A Data Acquisition/Switch System
 * Pfeiffer Vacuum MaxiGauge
 * Lakeshore Temperature Controller
