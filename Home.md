@@ -1,1 +1,6 @@
-Welcome to the MSControlSuite wiki!
+MSControlSuite Wiki!
+
+List of supported hardware.
+
+List of run-script commands.
+
