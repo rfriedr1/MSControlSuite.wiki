@@ -9,8 +9,54 @@ The following run-script commands are available:
 ## plots and data evaluation
 
 ## storing analysis data
+* analysis_session_new(AnalysisID; AnalysisName; AnalysisType)
+
+Creates a new AnalysisSession. AnalysisID can be used to identify the analysis (e.g. sample ID). AnalysisName can be used to store the name of the sample of standard. AnalysisType is used to identify the type of analysis (sample, air, blank,…).
+
+If those parameters are not given, a dialog appears and asks for the parameters.
+
+If a SampleList is used to automatically run samples those information are provided by the SampleList. The SampleList will overwrite any explicitly given parameter.
+
+* analysis_session_add_switch_counter(switch_name)
+
+The activation of all switches is monitored and counted. Using this command saves the counter of the given switch.
+
+* analysis_session_add_standard_data(standard_name)
+
+Adds the standard information of the standard standard_name to the AnalysisSession that is being processed by the script (or subscript).
+
+* analysis_session_add_pipette_data(pipette_name; number_of_shots)
+
+Adds the pipette information of the pipette pipette_name to the AnalysisSession that is being processed by the script (or subscript). Number_of_shots is the number of used pipettes for this analysis
+
+* analysis_session_dump
+
+Writes all Analysis data into the textfile or database (depending on the settings). At this point only text files are supported.
+
+* analysis_session_close
+
+Closes the AnalysisSession and removes the AnalysisObject from Memory. Should be performed after data acquicition is finished to free up memory.
 
 ## data acquisition
+* set_time_zero(instrument)
+
+Sets the value “time zero” of the instrument. Time zero is typically used in spectrometers to mark the inlet of the gas. The command is ignored if the given instrument doesn’t support this function.
+
+* set_magnet(instrument; value)
+
+Sets the magnet of the instrument to value. The units of value are the units that the instrument used to control the magnet, e.g. Thermos Qtegra uses magnet voltage.
+
+for Qtegra value is DAC
+
+
+* signal_vs_magnet(instrument; magnet_value; detector; integrtime; settling_time) -> plotname
+
+Sets the magnet of instrument to magnet_value, waits settling_time before starting the integration of the signal for integrtime. After that the measured signal of the detector is returned and plotted versus the magent_value in plot plot_name.
+Qtegra supports only certain values of integrtime.
+
+Magnet_value can be a number or a string the identifies an isotope in the magfield_table 
+
+
 * signal_vs_time(instrument;magnet_value;detector(s);integrtime;settling_time) -> plotname(s)
 
 Sets the magnet of instrument to magnet_value, waits settling_time before starting the integration of the signal for integrtime. After that the measured signal of the detector(s) is (are) returned and plotted versus time in plot(s) plot_name(s).
