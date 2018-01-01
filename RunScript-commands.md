@@ -7,6 +7,38 @@ The following run-script commands are available:
 ## temperature controller
 
 ## plots and data evaluation
+* plot_open(plot_name)
+
+Opens a new plot window named plot_name
+
+* plot_xlabel(plot_name; label)
+
+Sets the xlabel of the plot plot_name to label
+
+* plot_ylabel(plot_name;label)
+
+Sets the ylabel of the plot plot_name to label
+
+* plot_close(plot_name)
+
+Closes the new plot window named plot_name
+
+* plot_find_single_peak(plot_name; MFT_name; isotope_name(MFT); threshold)
+
+Finds the center of a single peak by using the data displayed in the plot plot_name. If a peak was found the result is written into the magfield table (MFT) named MFT_name using the isotope isotope_name. That isotope must already exist in given MFT. If the signal is below Threshold no peak centering will be performed
+
+* plot_find_double_peak(plot_name; MFT_name; isotope_name(MFT); threshold; offset)
+
+Finds the center of a double peak by using the data displayed in the plot plot_name. If a peak was found the result is written into the magfield table (MFT) named MFT_name using the isotope isotope_name. That isotope must already exist in given MFT. If the signal is below Threshold no peak centering will be performed.
+If only one peak is found offset is being used to calculate the peak position of the desired isotope, e.g. a value of -0.01 is equal to a peak that is 0.01 units below (lower mass) the found peak. Respectively, a positive number represents a peak that is above (higher mass) the found peak.
+
+* plot_fit_data(plot_name;  fittype[linear, 2nd, 3rd])
+
+Fits the data displayed in the plot plot_name. using fittype. Fitype can have the values: linear, 2nd or 3rd.
+Linear = linear fit
+2nd = polynomial fit 2nd order
+3rd = polynomial fit 3rd order
+
 
 ## storing analysis data
 * analysis_session_new(AnalysisID; AnalysisName; AnalysisType)
