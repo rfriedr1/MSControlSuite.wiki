@@ -1,10 +1,61 @@
 The following run-script commands are available:
 
 ## script control
+* //
+
+Lines starting with // are comments and will be ignored
+
+* wait(number)
+
+Wait number of seconds
+
+* message(text)
+
+Displays text in the message window (right hand corner of the main window)
+
+* message(clear)
+
+Clears the message window
+
+* alert(text)
+
+Displays a dialog with text and waits for confirmation
+
+* open_script(rel.path\scriptname)
+
+Opens a new script with name scriptname. The script must be in the base ScriptFolder “RunScripts”.
+If the script is in a subfolder inside of “RunScripts” add the relative path to the scriptname. 
+
+**Example:** 
+Open_script(test.txt) opens the script “test.txt” that is located in “RunScripts\test.txt”
+
+Open_script(test\test.txt) opens the script “test.txt” that is located in “RunScripts\test\test.txt”
+
+* stop_and_wait(name)
+
+Creates a new flag or re-uses a flag named name and waits until the command “proceed(name)” is processed. If the command “proceed” was processed already, “stop_and_wait” proceeds immediately 
+
+* proceed(name)
+
+Tells a “stop_and_wait” command to proceed. Name is the name of the flag.
+
+* close_window
+
+Closes the current script window
 
 ## switches
+* open(switch_name)
+
+Opens switch named switch_name
+
+* close(switch_name)
+
+Closes switch named switch_name
 
 ## temperature controller
+* set_temp(name;temp;range)
+
+Sets the temperature of the controller name to temp and waits until the actual temperature is within range
 
 ## plots and data evaluation
 * plot_open(plot_name)
