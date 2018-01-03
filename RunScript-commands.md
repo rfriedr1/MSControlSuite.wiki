@@ -9,34 +9,12 @@ The following run-script commands are available:
 | wait(seconds) | pause script for the amount of _seconds_ |
 | message(text) | Displays _text_ in the message window (right hand corner of the main window) |
 | message(clear) | Clears the message window |
-
-* Lines starting with "//" are comments and will be ignored
-
-* wait(seconds)
-
-pause script for the amount of _seconds_
-
-* message(text)
-
-Displays _text_ in the message window (right hand corner of the main window)
-
-* message(clear)
-
-Clears the message window
-
-* alert(text)
-
-Displays a dialog with _text_ and waits for confirmation
-
-* open_script(rel.path\scriptname)
-
-Opens a new script with name _scriptname_. The script must be in the base ScriptFolder “RunScripts”.
-If the script is in a subfolder inside of “RunScripts” add the relative path to the scriptname. 
-
+| alert(text) | Displays a dialog with _text_ and waits for confirmation |
+| open_script(rel.path\scriptname) | Opens a new script with name _scriptname_. The script must be in the base ScriptFolder “RunScripts”. If the script is in a subfolder inside of “RunScripts” add the relative path to the scriptname. 
 **Example:** 
 Open_script(test.txt) opens the script “test.txt” that is located in “RunScripts\test.txt”
-
-Open_script(test\test.txt) opens the script “test.txt” that is located in “RunScripts\test\test.txt”
+Open_script(test\test.txt) opens the script “test.txt” that is located in “RunScripts\test\test.txt” |
+| stop_and_wait(flagname) | Creates a new flag or re-uses a flag named _flagname_ and waits until the command “proceed(flagname)” is processed. If the command “proceed” was processed already, “stop_and_wait” proceeds immediately |
 
 * stop_and_wait(flagname)
 
