@@ -35,11 +35,11 @@ The following run-script commands are available:
 | --------| ------------|
 | plot_open(plot_name) | Opens a new plot window named _plot_name_ |
 | plot_xlabel(plot_name; label) | Sets the xlabel of the plot _plot_name_ to _label_ |
-| plot_ylabel(plot_name;label) | Sets the ylabel of the plot _plot_name_ to _label_ |
+| plot_ylabel(plot_name; label) | Sets the ylabel of the plot _plot_name_ to _label_ |
 | plot_close(plot_name) | Closes the new plot window named _plot_name_ |
 | plot_find_single_peak(plot_name; MFT_name; isotope_name(MFT); threshold) | Finds the center of a single peak by using the data displayed in the plot _plot_name_. If a peak was found the result is written into the magfield table (MFT) named _MFT_name_ using the isotope _isotope_name_. That isotope must already exist in given MFT. If the signal is below Threshold no peak centering will be performed |
 | plot_find_double_peak(plot_name; MFT_name; isotope_name(MFT); threshold; offset) | Finds the center of a double peak by using the data displayed in the plot _plot_name_. If a peak was found the result is written into the magfield table (MFT) named _MFT_name_ using the isotope _isotope_name_. That isotope must already exist in given MFT. If the signal is below _threshold_ no peak centering will be performed. <br/> If only one peak is found _offset_ is being used to calculate the peak position of the desired isotope, e.g. a value of -0.01 is equal to a peak that is 0.01 units below (lower mass) the found peak. Respectively, a positive number represents a peak that is above (higher mass) the found peak. |
-| plot_fit_data(plot_name;  fittype[linear, 2nd, 3rd]) | Fits the data displayed in the plot _plot_name_. using fittype. _Fitype_ can have the values: linear, 2nd or 3rd. <br/> Linear = linear fit <br/> 2nd = polynomial fit 2nd order <br/> 3rd = polynomial fit 3rd order |
+| plot_fit_data(plot_name; fittype[linear, 2nd, 3rd]) | Fits the data displayed in the plot _plot_name_. using fittype. _Fitype_ can have the values: linear, 2nd or 3rd. <br/> Linear = linear fit <br/> 2nd = polynomial fit 2nd order <br/> 3rd = polynomial fit 3rd order |
 
 
 ## storing analysis data
