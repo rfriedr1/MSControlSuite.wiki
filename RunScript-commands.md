@@ -3,6 +3,9 @@ The following run-script commands are available:
 | Command | Explanation |
 | --------| ------------|
 ## script control
+
+| Command | Explanation |
+| --------| ------------|
 * Lines starting with "//" are comments and will be ignored
 
 * wait(seconds)
@@ -44,6 +47,10 @@ Tells a “stop_and_wait” command to proceed. _Flagname_ is the name of the fl
 Closes the current script window
 
 ## switches
+
+| Command | Explanation |
+| --------| ------------|
+
 * open(switch_name)
 
 Opens switch named _switch_name_
@@ -53,11 +60,19 @@ Opens switch named _switch_name_
 Closes switch named _switch_name_
 
 ## temperature controller
+
+| Command | Explanation |
+| --------| ------------|
+
 * set_temp(name;temp;range)
 
 Sets the temperature of the controller _name_ to temp and waits until the actual temperature is within range
 
 ## plots and data evaluation
+
+| Command | Explanation |
+| --------| ------------|
+
 * plot_open(plot_name)
 
 Opens a new plot window named _plot_name_
@@ -92,6 +107,10 @@ Linear = linear fit
 
 
 ## storing analysis data
+
+| Command | Explanation |
+| --------| ------------|
+
 * analysis_session_new(AnalysisID; AnalysisName; AnalysisType)
 
 Creates a new AnalysisSession. _AnalysisID_ can be used to identify the analysis (e.g. sample ID). _AnalysisName_ can be used to store the name of the sample of standard. _AnalysisType_ is used to identify the type of analysis (sample, air, blank, std,…).
@@ -121,6 +140,10 @@ Writes all Analysis data into the textfile or database (depending on the setting
 Closes the AnalysisSession and removes the AnalysisObject from Memory. Should be performed after data acquicition is finished to free up memory.
 
 ## data acquisition
+
+| Command | Explanation |
+| --------| ------------|
+
 * set_time_zero(instrument)
 
 Sets the value “time zero” of the _instrument_. Time zero is typically used in spectrometers to mark the inlet of the gas. The command is ignored if the given _instrument_ doesn’t support this function.
@@ -189,6 +212,11 @@ The data are stored during an analysis session and saved with the whole session.
 A list of available SystemDevices is given in MSControl SystemDevice.ini
 
 ### sample list
+
+| Command | Explanation |
+| --------| ------------|
+| SampleList_proceed | If a SampleList is used to run multiple samples automatically, the sample list starts running the next sample when this command is processed. The command is being ignored if samples are run without a SampleList. |
+
 * SampleList_proceed
 
 
