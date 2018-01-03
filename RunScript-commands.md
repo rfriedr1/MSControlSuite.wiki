@@ -1,11 +1,13 @@
 The following run-script commands are available:
 
+| Command | Explanation |
+| --------| ------------|
 ## script control
 * Lines starting with "//" are comments and will be ignored
 
-* wait(number)
+* wait(seconds)
 
-Wait _number_ of seconds
+pause script for the amount of _seconds_
 
 * message(text)
 
