@@ -12,70 +12,33 @@ The following run-script commands are available:
 | alert(text) | Displays a dialog with _text_ and waits for confirmation |
 | open_script(rel.path\scriptname) | Opens a new script with name _scriptname_. The script must be in the base ScriptFolder “RunScripts”. If the script is in a subfolder inside of “RunScripts” add the relative path to the scriptname. <br/> <br/> **Example:** <br/> Open_script(test.txt) opens the script “test.txt” that is located in “RunScripts\test.txt” <br/> Open_script(test\test.txt) opens the script “test.txt” that is located in “RunScripts\test\test.txt” |
 | stop_and_wait(flagname) | Creates a new flag or re-uses a flag named _flagname_ and waits until the command “proceed(flagname)” is processed. If the command “proceed” was processed already, “stop_and_wait” proceeds immediately |
-
-* stop_and_wait(flagname)
-
-Creates a new flag or re-uses a flag named _flagname_ and waits until the command “proceed(flagname)” is processed. If the command “proceed” was processed already, “stop_and_wait” proceeds immediately 
-
-* proceed(flagname)
-
-Tells a “stop_and_wait” command to proceed. _Flagname_ is the name of the flag.
-
-* close_window
-
-Closes the current script window
+| stop_and_wait(flagname) | Creates a new flag or re-uses a flag named _flagname_ and waits until the command “proceed(flagname)” is processed. If the command “proceed” was processed already, “stop_and_wait” proceeds immediately |
+| proceed(flagname) | signals a “stop_and_wait” command to proceed. _Flagname_ is the name of the flag |
+| close_window | Closes the current script window |
 
 ## switches
 
 | Command | Explanation |
 | --------| ------------|
-
-* open(switch_name)
-
-Opens switch named _switch_name_
-
-* close(switch_name)
-
-Closes switch named _switch_name_
+| open(switch_name) | Opens switch named _switch_name_ |
+| close(switch_name) | Closes switch named _switch_name_ |
 
 ## temperature controller
 
 | Command | Explanation |
 | --------| ------------|
-
-* set_temp(name;temp;range)
-
-Sets the temperature of the controller _name_ to temp and waits until the actual temperature is within range
+| set_temp(name;temp;range) | Sets the temperature of the controller _name_ to temp and waits until the actual temperature is within range |
 
 ## plots and data evaluation
 
 | Command | Explanation |
 | --------| ------------|
-
-* plot_open(plot_name)
-
-Opens a new plot window named _plot_name_
-
-* plot_xlabel(plot_name; label)
-
-Sets the xlabel of the plot _plot_name_ to _label_
-
-* plot_ylabel(plot_name;label)
-
-Sets the ylabel of the plot _plot_name_ to _label_
-
-* plot_close(plot_name)
-
-Closes the new plot window named _plot_name_
-
-* plot_find_single_peak(plot_name; MFT_name; isotope_name(MFT); threshold)
-
-Finds the center of a single peak by using the data displayed in the plot _plot_name_. If a peak was found the result is written into the magfield table (MFT) named _MFT_name_ using the isotope _isotope_name_. That isotope must already exist in given MFT. If the signal is below Threshold no peak centering will be performed
-
-* plot_find_double_peak(plot_name; MFT_name; isotope_name(MFT); threshold; offset)
-
-Finds the center of a double peak by using the data displayed in the plot _plot_name_. If a peak was found the result is written into the magfield table (MFT) named _MFT_name_ using the isotope _isotope_name_. That isotope must already exist in given MFT. If the signal is below _threshold_ no peak centering will be performed.
-If only one peak is found _offset_ is being used to calculate the peak position of the desired isotope, e.g. a value of -0.01 is equal to a peak that is 0.01 units below (lower mass) the found peak. Respectively, a positive number represents a peak that is above (higher mass) the found peak.
+| plot_open(plot_name) | Opens a new plot window named _plot_name_ |
+| plot_xlabel(plot_name; label) | Sets the xlabel of the plot _plot_name_ to _label_ |
+| plot_ylabel(plot_name;label) | Sets the ylabel of the plot _plot_name_ to _label_ |
+| plot_close(plot_name) | Closes the new plot window named _plot_name_ |
+| plot_find_single_peak(plot_name; MFT_name; isotope_name(MFT); threshold) | Finds the center of a single peak by using the data displayed in the plot _plot_name_. If a peak was found the result is written into the magfield table (MFT) named _MFT_name_ using the isotope _isotope_name_. That isotope must already exist in given MFT. If the signal is below Threshold no peak centering will be performed |
+| plot_find_double_peak(plot_name; MFT_name; isotope_name(MFT); threshold; offset) | Finds the center of a double peak by using the data displayed in the plot _plot_name_. If a peak was found the result is written into the magfield table (MFT) named _MFT_name_ using the isotope _isotope_name_. That isotope must already exist in given MFT. If the signal is below _threshold_ no peak centering will be performed. <br/> If only one peak is found _offset_ is being used to calculate the peak position of the desired isotope, e.g. a value of -0.01 is equal to a peak that is 0.01 units below (lower mass) the found peak. Respectively, a positive number represents a peak that is above (higher mass) the found peak. |
 
 * plot_fit_data(plot_name;  fittype[linear, 2nd, 3rd])
 
