@@ -1,11 +1,15 @@
 The following run-script commands are available:
 
-| Command | Explanation |
-| --------| ------------|
+
 ## script control
 
 | Command | Explanation |
 | --------| ------------|
+| // | Lines starting with "//" are comments and will be ignored |
+| wait(seconds) | pause script for the amount of _seconds_ |
+| message(text) | Displays _text_ in the message window (right hand corner of the main window) |
+| message(clear) | Clears the message window |
+
 * Lines starting with "//" are comments and will be ignored
 
 * wait(seconds)
@@ -216,9 +220,3 @@ A list of available SystemDevices is given in MSControl SystemDevice.ini
 | Command | Explanation |
 | --------| ------------|
 | SampleList_proceed | If a SampleList is used to run multiple samples automatically, the sample list starts running the next sample when this command is processed. The command is being ignored if samples are run without a SampleList. |
-
-* SampleList_proceed
-
-
-If a SampleList is used to run multiple samples automatically, the sample list starts running the next sample when this command is processed.
-The command is being ignored if samples are run without a SampleList.
